@@ -117,7 +117,7 @@ function Services() {
         ref={servicesListRef}
       >
         {services.map(service => (
-          <div key={service.title} className="service-block glass-box">
+          <div key={service.title} className="service-block glass">
             <div className="service-block-header">
               <p className="service-block-symbol">{service.symbol}</p>
               <h2 className="service-block-title">{service.title}</h2>
@@ -133,7 +133,7 @@ function Services() {
         ))}
       </section>
 
-      <section className="services-faq" ref={faqRef}>
+      <section className="services-faq glass" ref={faqRef}>
         <h2 className="section-heading">Frequently Asked</h2>
         <div className={`faq-list ${faqVisible ? 'faq-list-visible' : ''}`}>
           {allFaqs.map((faq, index) => (
@@ -141,14 +141,17 @@ function Services() {
               <button
                 type="button"
                 className="faq-question-toggle"
+                aria-expanded={openFaqIndex === index}
                 onClick={() => setOpenFaqIndex(openFaqIndex === index ? null : index)}
               >
                 <span className="faq-question">{faq.question}</span>
                 <span className="faq-icon">{openFaqIndex === index ? '－' : '＋'}</span>
               </button>
-              {openFaqIndex === index && (
-                <p className="faq-answer">{faq.answer}</p>
-              )}
+                <div className={`faq-answer-wrap ${openFaqIndex === index ? 'faq-answer-wrap-open' : ''}`}>
+                  <div className="faq-answer-inner">
+                    <p className="faq-answer">{faq.answer}</p>
+                  </div>
+                </div>
             </div>
           ))}
         </div>

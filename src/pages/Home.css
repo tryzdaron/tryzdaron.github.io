@@ -334,6 +334,7 @@
 .tag-pill:nth-child(5) { animation-delay: 0.45s; }
 .tag-pill:nth-child(6) { animation-delay: 0.55s; }
 .tag-pill:nth-child(7) { animation-delay: 0.65s; }
+.tag-pill:nth-child(8) { animation-delay: 0.75s; }
 
 .tag-pill.lang {
   color: var(--tag-lang);

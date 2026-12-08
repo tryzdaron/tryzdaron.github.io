@@ -39,6 +39,13 @@ function Home() {
   const codeContentRef = useRef(null)
   const contactBoxRef = useRef(null)
 
+  // skill tabs
+  const languageSkills = ['HTML', 'CSS', 'JavaScript', 'PHP', 'Python', 'SQL/MySQL']
+  const toolSkills = ['WordPress', 'Shopify', 'GoHighLevel', 'n8n', 'Supabase', 'React', 'AI/LLM Integrations', 'SEO']
+  const learningSkills = ['SalesForce', 'TypeScript', '3D Printing', 'Video Editing', 'AI Training', 'Industrial Automation', 'Mechatronics']
+
+const skillCount = languageSkills.length + toolSkills.length + learningSkills.length
+
   // 4 featured projects, client work first then personal builds
   const featuredTitles = [
     'CleanCo Australia',
@@ -474,7 +481,7 @@ function Home() {
 
             <div className="code-editor-content" ref={codeContentRef}>
 
-              {/* Skills */}
+            {/* Skills */}
               <div className="terminal-block">
                 <p className="command-line">
                   <span className="prompt">PS C:\Users&gt;</span>{skillsCommandText}
@@ -500,7 +507,7 @@ function Home() {
                       <div className="skill-card">
                         <p className="json-key">"tools"</p>
                         <div className="tag-row">
-                          {['WordPress', 'Shopify', 'GoHighLevel', 'n8n', 'Supabase', 'React', 'AI/LLM Integrations'].map(skill => (
+                          {['WordPress', 'Shopify', 'GoHighLevel', 'n8n', 'Supabase', 'React', 'AI/LLM Integrations', 'SEO'].map(skill => (
                             <span key={skill} className="tag-pill tool">{skill}</span>
                           ))}
                         </div>
@@ -509,14 +516,14 @@ function Home() {
                       <div className="skill-card">
                         <p className="json-key">"activelyLearning"</p>
                         <div className="tag-row">
-                          {['SEO', 'SalesForce', 'TypeScript', '3D Printing', 'Video Editing'].map(skill => (
+                          {['SalesForce', 'TypeScript', '3D Printing', 'Video Editing', 'AI Training', 'Industrial Automation', 'Mechatronics'].map(skill => (
                             <span key={skill} className="tag-pill learn">{skill}</span>
                           ))}
                         </div>
                       </div>
                     </div>
 
-                    <p className="terminal-success">✓ 15 skills loaded successfully</p>
+                    <p className="terminal-success">✓ 21 skills loaded successfully</p>
                   </>
                 )}
               </div>

@@ -90,6 +90,9 @@
 
 .services-faq {
   margin-bottom: 60px;
+  padding: 24px 24px 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
 }
 
 .faq-list {
@@ -215,6 +218,7 @@
 
   .services-faq {
     margin-bottom: 32px;
+    padding: 16px 14px 4px;
   }
 
   .services-faq .section-heading {
@@ -235,5 +239,27 @@
 
   .faq-answer {
     font-size: 0.8rem;
+  }
+
+    .faq-answer-wrap {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+  }
+
+  .faq-answer-wrap-open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+
+  .faq-answer-inner {
+    overflow: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .faq-answer-wrap {
+      transition: none;
+    }
   }
 }
