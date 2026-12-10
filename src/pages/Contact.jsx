@@ -244,7 +244,7 @@ function Contact() {
         </div>
 
         <div className="contact-side-column">
-          <div className="contact-status-card glass-box">
+          <div className="contact-status-card glass">
             <p className="command-line">
               <span className="prompt">&gt;</span> status --check
             </p>

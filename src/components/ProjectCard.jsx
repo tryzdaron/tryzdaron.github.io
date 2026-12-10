@@ -15,7 +15,7 @@ function ProjectCard({ project, delay }) {
 
   return (
     <div
-      className={`project-card ${open ? 'project-card-open' : ''}`}
+      className={`project-card glass ${open ? 'project-card-open' : ''}`}
       style={delay !== undefined ? { animationDelay: `${delay}s` } : undefined}
     >
       <div
