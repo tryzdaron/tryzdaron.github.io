@@ -498,7 +498,7 @@ const skillCount = languageSkills.length + toolSkills.length + learningSkills.le
                       <div className="skill-card">
                         <p className="json-key">"languages"</p>
                         <div className="tag-row">
-                          {['HTML', 'CSS', 'JavaScript', 'PHP', 'Python', 'SQL/MySQL'].map(skill => (
+                          {languageSkills.map(skill => (
                             <span key={skill} className="tag-pill lang">{skill}</span>
                           ))}
                         </div>
@@ -507,7 +507,7 @@ const skillCount = languageSkills.length + toolSkills.length + learningSkills.le
                       <div className="skill-card">
                         <p className="json-key">"tools"</p>
                         <div className="tag-row">
-                          {['WordPress', 'Shopify', 'GoHighLevel', 'n8n', 'Supabase', 'React', 'AI/LLM Integrations', 'SEO'].map(skill => (
+                          {toolSkills.map(skill => (
                             <span key={skill} className="tag-pill tool">{skill}</span>
                           ))}
                         </div>
@@ -516,14 +516,14 @@ const skillCount = languageSkills.length + toolSkills.length + learningSkills.le
                       <div className="skill-card">
                         <p className="json-key">"activelyLearning"</p>
                         <div className="tag-row">
-                          {['SalesForce', 'TypeScript', '3D Printing', 'Video Editing', 'AI Training', 'Industrial Automation', 'Mechatronics'].map(skill => (
+                          {learningSkills.map(skill => (
                             <span key={skill} className="tag-pill learn">{skill}</span>
                           ))}
                         </div>
                       </div>
                     </div>
 
-                    <p className="terminal-success">✓ 21 skills loaded successfully</p>
+                    <p className="terminal-success">✓ {skillCount} skills loaded successfully</p>
                   </>
                 )}
               </div>
