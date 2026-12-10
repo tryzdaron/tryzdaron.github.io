@@ -226,11 +226,11 @@ html, body, #root {
   pointer-events: none;
 }
 
-/* put this class on any box that should be slightly see-through. the strength is --glass above */
+/* glass filter */
 .glass {
   background-color: var(--glass);
-  backdrop-filter: blur(var(--glass-blur));
   -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur));
 }
 
 
@@ -326,7 +326,7 @@ html, body, #root {
   pointer-events: none;
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
-  background: var(--nav-glass);
+  backdrop-filter: blur(20px) saturate(180%);
 }
 
 .navbar-glass-a {
@@ -503,8 +503,8 @@ html, body, #root {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  backdrop-filter: blur(0px) saturate(300%);
   -webkit-backdrop-filter: blur(0px) saturate(300%);
+  backdrop-filter: blur(0px) saturate(300%);
   mask-image: linear-gradient(to bottom, black 0%, transparent 40%);
   -webkit-mask-image: linear-gradient(to bottom, black 0%, transparent 40%);
 }
