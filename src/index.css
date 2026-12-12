@@ -15,8 +15,8 @@
   --surface-deep: #F8F8F8;
   --surface-sunken: #E0E0E0;
   --surface-raised: #DFDFDF;
-  --glass: rgba(243, 243, 243, 0.8);
-  --glass-blur: 4px;
+  --glass: rgba(243, 243, 243, 0.92);
+  --glass-blur: 20px;
 
   --border: #CACACA;
   --border-soft: #D8D8D8;
@@ -77,7 +77,7 @@
   --surface-deep: #1E1E1E;
   --surface-sunken: #181818;
   --surface-raised: #2D2D2D;
-  --glass: rgba(37, 37, 38, 0.8);
+  --glass: rgba(37, 37, 38, 0.92);
 
   --border: #333333;
   --border-soft: #2D2D2D;
@@ -232,7 +232,6 @@ html, body, #root {
   -webkit-backdrop-filter: blur(var(--glass-blur));
   backdrop-filter: blur(var(--glass-blur));
 }
-
 
 /* theme button, floats on every page */
 
